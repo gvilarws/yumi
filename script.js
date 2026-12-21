@@ -21,7 +21,7 @@ campoSenha.addEventListener("input", function() {
 formulario.addEventListener("submit", function(evento) {
     evento.preventDefault();
 
-    if (campoSenha.value.trim() === "13/10/2026") {
+    if (campoSenha.value.trim() === "30/11/2026") {
         document.getElementById("login").classList.add("escondida");
         document.getElementById("inicio").classList.remove("escondida");
 
